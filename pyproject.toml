@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aptmem-lingbot-inference"
+version = "0.1.0"
+description = "AptMem inference and memory baselines for LingBot-World v2"
+license = { file = "LICENSE.txt" }
+readme = "README.md"
+requires-python = ">=3.10,<4.0"
+dependencies = [
+    "torch>=2.4.0",
+    "torchvision>=0.19.0",
+    "opencv-python>=4.9.0.80",
+    "diffusers>=0.31.0",
+    "transformers>=4.49.0,<=4.51.3",
+    "tokenizers>=0.20.3",
+    "accelerate>=1.1.1",
+    "tqdm",
+    "imageio",
+    "easydict",
+    "einops",
+    "ftfy",
+    "imageio-ffmpeg",
+    "flash_attn>=2.7,<3",
+    "safetensors",
+    "numpy>=1.23.5,<2",
+    "scipy"
+]
+
+[project.urls]
+Homepage = "https://aswhalefall.github.io/AptMem/"
+Repository = "https://github.com/Aswhalefall/AptMem"
+Documentation = "https://github.com/Aswhalefall/AptMem/blob/main/docs/INFERENCE.md"
+
+[project.optional-dependencies]
+accelerated = ["torch==2.7.1", "triton==3.3.1", "flash_attn==2.8.3"]
+# Compatibility with the initial release; prefer the topology-neutral extra.
+b200 = ["torch==2.7.1", "triton==3.3.1", "flash_attn==2.8.3"]
+dev = [
+    "pytest",
+    "black",
+    "flake8",
+    "isort",
+    "mypy",
+    "huggingface-hub[cli]"
+]
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+include = ["wan*", "aptmem*", "baselines*"]
+exclude = ["baselines.tests*", "baselines.upstream*", "baselines.results*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"wan" = ["**/*.py"]
+"aptmem" = ["configs/*.json"]
+"baselines" = ["configs/*.json", "sources.lock.json", "licenses/*", "NOTICE.md"]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
+
+[tool.mypy]
+strict = true
+
+

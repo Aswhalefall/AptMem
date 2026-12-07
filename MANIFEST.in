@@ -1,0 +1,16 @@
+include LICENSE.txt README.md requirements.txt
+recursive-include docs *.md
+recursive-include docs/assets *.svg
+recursive-include examples *.jpg *.txt *.npy
+recursive-include tests *.py
+include scripts/smoke_runtime.py scripts/smoke_baselines.py
+recursive-include baselines/licenses *
+prune baselines/upstream
+prune baselines/results
+prune weights
+prune checkpoints
+prune outputs
+prune logs
+prune build
+prune dist
+global-exclude __pycache__ *.py[cod]

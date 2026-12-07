@@ -1,0 +1,5 @@
+upstream/
+results/
+__pycache__/
+!sources.lock.json
+!configs/*.json

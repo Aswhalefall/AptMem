@@ -1,0 +1,487 @@
+{
+  "methods": [
+    {
+      "latency_s": 210.80553253053222,
+      "peak_gpu_gib": 155.59613037109375,
+      "logical_bf16_kv_gib": 110.44921875,
+      "percent_full_pairs": 100.0,
+      "id": "native_full",
+      "name": "Full KV",
+      "score": 78.13487521186686,
+      "color": "#758492"
+    },
+    {
+      "latency_s": 136.21921461250167,
+      "peak_gpu_gib": 76.15869140625,
+      "logical_bf16_kv_gib": 24.1607666015625,
+      "percent_full_pairs": 21.875,
+      "id": "fifo",
+      "name": "FIFO",
+      "score": 73.67994390524247,
+      "color": "#bc844d"
+    },
+    {
+      "latency_s": 134.62837543402566,
+      "peak_gpu_gib": 76.15869140625,
+      "logical_bf16_kv_gib": 24.1607666015625,
+      "percent_full_pairs": 21.875,
+      "id": "attention_sink",
+      "name": "Attention Sink",
+      "score": 76.42188180336066,
+      "color": "#259ca5"
+    },
+    {
+      "latency_s": 118.09955875994638,
+      "peak_gpu_gib": 135.06683349609375,
+      "logical_bf16_kv_gib": 73.6328125,
+      "percent_full_pairs": 66.66666666666667,
+      "id": "worldkv",
+      "name": "WorldKV",
+      "score": 76.53970557507502,
+      "color": "#6489e6"
+    },
+    {
+      "latency_s": 98.7996849019546,
+      "peak_gpu_gib": 155.64691162109375,
+      "logical_bf16_kv_gib": 110.44921875,
+      "percent_full_pairs": 100.0,
+      "id": "relax",
+      "name": "Relax Forcing",
+      "score": 77.21290296991737,
+      "color": "#a078d0"
+    },
+    {
+      "latency_s": 139.33520109253004,
+      "peak_gpu_gib": 77.05712890625,
+      "logical_bf16_kv_gib": 24.1607666015625,
+      "percent_full_pairs": 21.875,
+      "id": "deep_sink",
+      "name": "Deep Sink",
+      "score": 77.28146886448725,
+      "color": "#99ac50"
+    },
+    {
+      "latency_s": 128.62772516801488,
+      "peak_gpu_gib": 80.19384765625,
+      "logical_bf16_kv_gib": 18.408203125,
+      "percent_full_pairs": 16.666666666666668,
+      "id": "deep_forcing",
+      "name": "Deep Forcing",
+      "score": 76.86921323941439,
+      "color": "#d0849f"
+    },
+    {
+      "latency_s": 149.48488145100418,
+      "peak_gpu_gib": 89.31683349609375,
+      "logical_bf16_kv_gib": 27.344356536865234,
+      "percent_full_pairs": 24.757401497568523,
+      "id": "ngsafe",
+      "name": "AptMem",
+      "score": 78.29846204426512,
+      "color": "#ff655b"
+    }
+  ],
+  "scenes": [
+    {
+      "case": 107,
+      "title": "Bookstore",
+      "headline": "Recover the globe and the aisle.",
+      "note": "Look for the globe to the right of the central aisle. AptMem recovers it; Full KV changes its placement and scale in the displayed return views.",
+      "selected": 4,
+      "frames": [
+        1,
+        96,
+        191,
+        286,
+        333,
+        381
+      ],
+      "images": {
+        "native_full": [
+          "assets/frames/86bbcf25d3cf5a33c3f9.jpeg",
+          "assets/frames/d571719940d9390979d9.jpeg",
+          "assets/frames/f4b2b4da149d4565c17a.jpeg",
+          "assets/frames/891ed5abaf7a0e62eff8.jpeg",
+          "assets/frames/1632ca4d09f5645b11a6.jpeg",
+          "assets/frames/8671759b5f7d9b8e025b.jpeg"
+        ],
+        "fifo": [
+          "assets/frames/e3537fc3e331a203f852.jpeg",
+          "assets/frames/d36ec31f286a8a09dac1.jpeg",
+          "assets/frames/7e932725e9a9dde38844.jpeg",
+          "assets/frames/762924da5a023c840b85.jpeg",
+          "assets/frames/3bf7b09b1cb967f3f557.jpeg",
+          "assets/frames/42799005ee195d292bb4.jpeg"
+        ],
+        "attention_sink": [
+          "assets/frames/e3537fc3e331a203f852.jpeg",
+          "assets/frames/22cb6a4ef679a9267ca1.jpeg",
+          "assets/frames/db7d2e648619bd338052.jpeg",
+          "assets/frames/0eae524ad6fdb90b3ad2.jpeg",
+          "assets/frames/e2efd17939dce7eea903.jpeg",
+          "assets/frames/b0996b3b9b52c4211dab.jpeg"
+        ],
+        "deep_sink": [
+          "assets/frames/e3537fc3e331a203f852.jpeg",
+          "assets/frames/679b1250f6303071c22f.jpeg",
+          "assets/frames/12130aeac65e904e5dfd.jpeg",
+          "assets/frames/8399414578ca249449c1.jpeg",
+          "assets/frames/800f3ff65afe8621d110.jpeg",
+          "assets/frames/932fe43d440820d78383.jpeg"
+        ],
+        "deep_forcing": [
+          "assets/frames/e3537fc3e331a203f852.jpeg",
+          "assets/frames/004247edb2c7b21fd78a.jpeg",
+          "assets/frames/a6acfec74fdb6fc76a34.jpeg",
+          "assets/frames/0c5838aa90ba80d60820.jpeg",
+          "assets/frames/a6f0cbe098c7330260cf.jpeg",
+          "assets/frames/22bb1137a9c2743bb71b.jpeg"
+        ],
+        "worldkv": [
+          "assets/frames/86bbcf25d3cf5a33c3f9.jpeg",
+          "assets/frames/5eeb12f4fe122cd09347.jpeg",
+          "assets/frames/297545d6bcd6fa2e37be.jpeg",
+          "assets/frames/b04ac7968c922b8db8ba.jpeg",
+          "assets/frames/397215569b28b8210017.jpeg",
+          "assets/frames/5aa0071deebe9e788bcd.jpeg"
+        ],
+        "relax": [
+          "assets/frames/86bbcf25d3cf5a33c3f9.jpeg",
+          "assets/frames/a74a7478a3734d70e754.jpeg",
+          "assets/frames/cc4b3f292bb238837cb4.jpeg",
+          "assets/frames/3e2dd6648a3a63516ccb.jpeg",
+          "assets/frames/7ed8cb19ff6a905f7b8b.jpeg",
+          "assets/frames/1915f2deb64d341b9c4b.jpeg"
+        ],
+        "ngsafe": [
+          "assets/frames/c2ded85ed00596501d02.jpeg",
+          "assets/frames/fe6f5c192cd31b17b5d6.jpeg",
+          "assets/frames/c3d166ee35678050ae76.jpeg",
+          "assets/frames/15b71cf800d4bb04084c.jpeg",
+          "assets/frames/5a7838b1bf7b1531a5d8.jpeg",
+          "assets/frames/601748204d2d3c63d6b7.jpeg"
+        ]
+      }
+    },
+    {
+      "case": 29,
+      "title": "Temple courtyard",
+      "headline": "Keep a recognizable arrangement.",
+      "note": "Follow the temple roof, flanking trees, and right-hand guardian lion. AptMem and Full KV recover a recognizable frontal arrangement at frame 333.",
+      "selected": 4,
+      "frames": [
+        1,
+        96,
+        191,
+        286,
+        333,
+        381
+      ],
+      "images": {
+        "native_full": [
+          "assets/frames/3aaa22f15eb12d263981.jpeg",
+          "assets/frames/e2b2cef44acd15f3d3ef.jpeg",
+          "assets/frames/956361798b4fc913ce3f.jpeg",
+          "assets/frames/1038ae8b9f5daf14996b.jpeg",
+          "assets/frames/20bbfb86ae9b72c5c35e.jpeg",
+          "assets/frames/146e88c9d3422386eb03.jpeg"
+        ],
+        "fifo": [
+          "assets/frames/de67d4d8576298a1a0de.jpeg",
+          "assets/frames/73f8e2974b9937cc2e44.jpeg",
+          "assets/frames/d66df526e0d82c701be9.jpeg",
+          "assets/frames/a8704f6cf21d38e235b6.jpeg",
+          "assets/frames/1181ebb05aa826ba347f.jpeg",
+          "assets/frames/fd7f4dd35a480dd32541.jpeg"
+        ],
+        "attention_sink": [
+          "assets/frames/de67d4d8576298a1a0de.jpeg",
+          "assets/frames/daa000e944ad5f646a95.jpeg",
+          "assets/frames/9623268495dc1b7e7aa0.jpeg",
+          "assets/frames/50ce480371ded66dde7c.jpeg",
+          "assets/frames/232ee8ac37a6789e88ad.jpeg",
+          "assets/frames/e1e2cb3234865a9bb286.jpeg"
+        ],
+        "deep_sink": [
+          "assets/frames/de67d4d8576298a1a0de.jpeg",
+          "assets/frames/88047ce01cd8638092ea.jpeg",
+          "assets/frames/a512d22a06af12278e6d.jpeg",
+          "assets/frames/f73e173884fedde1996d.jpeg",
+          "assets/frames/947a914d8d9afee64007.jpeg",
+          "assets/frames/70dd9ba2c76f7bb26a9e.jpeg"
+        ],
+        "deep_forcing": [
+          "assets/frames/de67d4d8576298a1a0de.jpeg",
+          "assets/frames/1579b2a6edc24d665785.jpeg",
+          "assets/frames/8d70cf2b16298fecac37.jpeg",
+          "assets/frames/c25d676018ef3cbac9b9.jpeg",
+          "assets/frames/8ae35311e9af8fbdd41d.jpeg",
+          "assets/frames/14387a0d82632cd7bc00.jpeg"
+        ],
+        "worldkv": [
+          "assets/frames/3aaa22f15eb12d263981.jpeg",
+          "assets/frames/25909e06ee63fb264074.jpeg",
+          "assets/frames/511cbb463fded8a4e41d.jpeg",
+          "assets/frames/51bdb35eec358c0a29b8.jpeg",
+          "assets/frames/d49e0cb25e4e4be5605e.jpeg",
+          "assets/frames/f5a3e81d4c153a7d5840.jpeg"
+        ],
+        "relax": [
+          "assets/frames/3aaa22f15eb12d263981.jpeg",
+          "assets/frames/833d151dfa457d2f6ff2.jpeg",
+          "assets/frames/995c5ed2119ac3ac44a6.jpeg",
+          "assets/frames/2031aaba4d9391567530.jpeg",
+          "assets/frames/51c4eff44f74832ae23a.jpeg",
+          "assets/frames/e6fcd378b3f8585fa6b2.jpeg"
+        ],
+        "ngsafe": [
+          "assets/frames/ca476522c4ba04b685d0.jpeg",
+          "assets/frames/37b2a49c8d5959e63a1f.jpeg",
+          "assets/frames/35178d743f91246a31cf.jpeg",
+          "assets/frames/d11ccce7f10eab295385.jpeg",
+          "assets/frames/338de7141be2610f6fa3.jpeg",
+          "assets/frames/187b2441f3ec5b551b35.jpeg"
+        ]
+      }
+    },
+    {
+      "case": 52,
+      "title": "Beach",
+      "headline": "Does the surfboard come back?",
+      "note": "At frame 286, AptMem recovers the yellow surfboard. Full KV and several baselines omit it; Deep Sink and Deep Forcing also recover a board, with surrounding changes.",
+      "selected": 3,
+      "frames": [
+        1,
+        96,
+        191,
+        286,
+        333,
+        381
+      ],
+      "images": {
+        "native_full": [
+          "assets/frames/05068c603fd4f9f10435.jpeg",
+          "assets/frames/6b846d68efdf7cdb5b8a.jpeg",
+          "assets/frames/0336d0238c7bd5dc9b07.jpeg",
+          "assets/frames/c39129bc22536ada7d2d.jpeg",
+          "assets/frames/b3a59c6181a35c38320b.jpeg",
+          "assets/frames/1398b5ffd0a72f570c59.jpeg"
+        ],
+        "fifo": [
+          "assets/frames/8ddb93161d95497ec647.jpeg",
+          "assets/frames/d549b8da8d3c5019cd17.jpeg",
+          "assets/frames/b0e1b90bbb059229bcea.jpeg",
+          "assets/frames/f250ccff4824d4f4b9c6.jpeg",
+          "assets/frames/7e86edf10110c42d4596.jpeg",
+          "assets/frames/7e4f0c5c050877dbcde3.jpeg"
+        ],
+        "attention_sink": [
+          "assets/frames/8ddb93161d95497ec647.jpeg",
+          "assets/frames/2d11c47de738c29df822.jpeg",
+          "assets/frames/8102af168ae6880c73fb.jpeg",
+          "assets/frames/7b04db720b25565160df.jpeg",
+          "assets/frames/863d231274391e34a302.jpeg",
+          "assets/frames/9c0bcebb51efc36e26f1.jpeg"
+        ],
+        "deep_sink": [
+          "assets/frames/8ddb93161d95497ec647.jpeg",
+          "assets/frames/66dbdbce119de90c80d0.jpeg",
+          "assets/frames/8d79a2afa129eaf28b26.jpeg",
+          "assets/frames/df23785bdf6dc8a5bd35.jpeg",
+          "assets/frames/3e2f273c8ae382a3305a.jpeg",
+          "assets/frames/1bcda534bc4c53942c86.jpeg"
+        ],
+        "deep_forcing": [
+          "assets/frames/8ddb93161d95497ec647.jpeg",
+          "assets/frames/8b6f4cff9f9859a927c2.jpeg",
+          "assets/frames/1286cdc3a8827e8ce72c.jpeg",
+          "assets/frames/3e86579f71a955f3bd11.jpeg",
+          "assets/frames/00c31c4d3e731a3ad415.jpeg",
+          "assets/frames/991635d1eafbcc85df02.jpeg"
+        ],
+        "worldkv": [
+          "assets/frames/05068c603fd4f9f10435.jpeg",
+          "assets/frames/e83d94faf66a128f3fea.jpeg",
+          "assets/frames/ef03bf55943d5611b842.jpeg",
+          "assets/frames/738e5897da165065a63c.jpeg",
+          "assets/frames/87907a71ce64c3dc0db4.jpeg",
+          "assets/frames/d60362f7e37326349ff3.jpeg"
+        ],
+        "relax": [
+          "assets/frames/05068c603fd4f9f10435.jpeg",
+          "assets/frames/ba34e8dacf9719b207ee.jpeg",
+          "assets/frames/fe569e1e276b184f6fa6.jpeg",
+          "assets/frames/19409362882d962a3b8e.jpeg",
+          "assets/frames/5ec932e724f98fa153f4.jpeg",
+          "assets/frames/0ffd370c7679b355b809.jpeg"
+        ],
+        "ngsafe": [
+          "assets/frames/1c23b34f3fb65b4c6342.jpeg",
+          "assets/frames/f9e1cba6988c4b7cbd38.jpeg",
+          "assets/frames/282552a90fd9a7700cfd.jpeg",
+          "assets/frames/b0758ce44b8ba43d08e8.jpeg",
+          "assets/frames/e06281f8933487ced9f3.jpeg",
+          "assets/frames/c3a1d1061badee131aac.jpeg"
+        ]
+      }
+    },
+    {
+      "case": 45,
+      "title": "Basketball court",
+      "headline": "Remember an occluded object.",
+      "note": "AptMem preserves a recognizable ball in the later views. Full KV returns to the court and shoes without the ball in these displayed frames.",
+      "selected": 4,
+      "frames": [
+        1,
+        96,
+        191,
+        286,
+        333,
+        381
+      ],
+      "images": {
+        "native_full": [
+          "assets/frames/546eadb8a04d0e9315c7.jpeg",
+          "assets/frames/6acd8d250b8635082c3b.jpeg",
+          "assets/frames/39bcd3ab78d398c06f03.jpeg",
+          "assets/frames/f5d4adef43e9b1961be3.jpeg",
+          "assets/frames/7edcc8de7df113b7d091.jpeg",
+          "assets/frames/6fbaa0fcd5165effdadc.jpeg"
+        ],
+        "fifo": [
+          "assets/frames/8f064b4c534a050b7400.jpeg",
+          "assets/frames/24f4f594d6b51a9aeba0.jpeg",
+          "assets/frames/e556df3c81d58fe54173.jpeg",
+          "assets/frames/4fc9f4b4722cc9c79b99.jpeg",
+          "assets/frames/e7c0312aa6b682220acc.jpeg",
+          "assets/frames/e456c9e9398ce3098481.jpeg"
+        ],
+        "attention_sink": [
+          "assets/frames/8f064b4c534a050b7400.jpeg",
+          "assets/frames/747337fe691281652aeb.jpeg",
+          "assets/frames/f1419689dff5b5e2895c.jpeg",
+          "assets/frames/a1d3248ef29eb19cddd2.jpeg",
+          "assets/frames/afb873b66aed32588834.jpeg",
+          "assets/frames/daf1268787fa379e5819.jpeg"
+        ],
+        "deep_sink": [
+          "assets/frames/8f064b4c534a050b7400.jpeg",
+          "assets/frames/e57b8a535b7f4dd93131.jpeg",
+          "assets/frames/f9527beb9dce62316d69.jpeg",
+          "assets/frames/236543b32bf1390fb9f8.jpeg",
+          "assets/frames/9f7aa665a6f41db95a21.jpeg",
+          "assets/frames/7bbd45f567dd58192cab.jpeg"
+        ],
+        "deep_forcing": [
+          "assets/frames/8f064b4c534a050b7400.jpeg",
+          "assets/frames/6c0de16cfe93464758cf.jpeg",
+          "assets/frames/60d21f4f71c39c244104.jpeg",
+          "assets/frames/04ece7a99afbdf72bf53.jpeg",
+          "assets/frames/1cc3a859e67a2aa09196.jpeg",
+          "assets/frames/9dd19a94c737a61c449e.jpeg"
+        ],
+        "worldkv": [
+          "assets/frames/546eadb8a04d0e9315c7.jpeg",
+          "assets/frames/91c7d23545fc917fdfa9.jpeg",
+          "assets/frames/e7346523d8e70db83c5f.jpeg",
+          "assets/frames/9346fda8e3b504d24228.jpeg",
+          "assets/frames/5306b54f876b477b82ff.jpeg",
+          "assets/frames/0bbed927618fb9660468.jpeg"
+        ],
+        "relax": [
+          "assets/frames/546eadb8a04d0e9315c7.jpeg",
+          "assets/frames/0debbe161798b4fa246e.jpeg",
+          "assets/frames/9582c6a16630dcfdf93a.jpeg",
+          "assets/frames/3f014bfde1f05df47589.jpeg",
+          "assets/frames/1d56a7ee090e300dd8cc.jpeg",
+          "assets/frames/a67d5916e7463bece38b.jpeg"
+        ],
+        "ngsafe": [
+          "assets/frames/8e15b8963dac9ad6f44a.jpeg",
+          "assets/frames/992e46fa4c41519adb54.jpeg",
+          "assets/frames/ab9cfffae82cbd3a3731.jpeg",
+          "assets/frames/9cf1ad7de20c05aee5aa.jpeg",
+          "assets/frames/69f84f6b4477adf585d7.jpeg",
+          "assets/frames/5f538c66e8c8195aca25.jpeg"
+        ]
+      }
+    },
+    {
+      "case": 88,
+      "title": "Crystalline hall",
+      "headline": "Appearance is not spatial recovery.",
+      "note": "A failure case: AptMem retains the colorful throne and crystalline appearance, but changes the staircase and stained-glass arrangement. Full KV and Deep Sink also alter the geometry.",
+      "selected": 4,
+      "frames": [
+        1,
+        96,
+        191,
+        286,
+        381
+      ],
+      "images": {
+        "native_full": [
+          "assets/frames/8431b4970aae6b961e5a.jpeg",
+          "assets/frames/f847590903a700f5ba8b.jpeg",
+          "assets/frames/e9c62983cfa97e6554c5.jpeg",
+          "assets/frames/59fb312a90ad70649363.jpeg",
+          "assets/frames/8ef6a3cf4111190a0791.jpeg"
+        ],
+        "fifo": [
+          "assets/frames/d6877a3013fdee6e074e.jpeg",
+          "assets/frames/1f5ffce8be2d16fc7321.jpeg",
+          "assets/frames/1121890fca70cd95a95b.jpeg",
+          "assets/frames/d216cb60de60363eb194.jpeg",
+          "assets/frames/3fc6d288c902b4a6c6cd.jpeg"
+        ],
+        "attention_sink": [
+          "assets/frames/d6877a3013fdee6e074e.jpeg",
+          "assets/frames/51072ae88454fb9a1e28.jpeg",
+          "assets/frames/e2442dea20b270fc711b.jpeg",
+          "assets/frames/42ee5022fba134e083ff.jpeg",
+          "assets/frames/ae8d94fcec8dc2a34c07.jpeg"
+        ],
+        "deep_sink": [
+          "assets/frames/d6877a3013fdee6e074e.jpeg",
+          "assets/frames/3711587f8ef6af314ad0.jpeg",
+          "assets/frames/e70e8aebde18ec66b6be.jpeg",
+          "assets/frames/902f039128364b6779c5.jpeg",
+          "assets/frames/50e88b7000ca9aaa19dd.jpeg"
+        ],
+        "deep_forcing": [
+          "assets/frames/d6877a3013fdee6e074e.jpeg",
+          "assets/frames/286da0c8f070bf6676ee.jpeg",
+          "assets/frames/ef322c817e6a3243792e.jpeg",
+          "assets/frames/f701382976b32d47535e.jpeg",
+          "assets/frames/2184da67e9a8d9882d90.jpeg"
+        ],
+        "worldkv": [
+          "assets/frames/8431b4970aae6b961e5a.jpeg",
+          "assets/frames/d32822bd3e8e4274187e.jpeg",
+          "assets/frames/f12e873e660b34a7ca3f.jpeg",
+          "assets/frames/821ba6b404b6b15ef12e.jpeg",
+          "assets/frames/37d9efb4a7ebb15224de.jpeg"
+        ],
+        "relax": [
+          "assets/frames/8431b4970aae6b961e5a.jpeg",
+          "assets/frames/ffba55519000e13d9b56.jpeg",
+          "assets/frames/e8566a1e998f08835a89.jpeg",
+          "assets/frames/700b2b25617d132dfc2b.jpeg",
+          "assets/frames/e237a41b917728562dc6.jpeg"
+        ],
+        "ngsafe": [
+          "assets/frames/d1b4521068724f204d08.jpeg",
+          "assets/frames/530d1c073b32c89060d8.jpeg",
+          "assets/frames/1b45a1c5aed546ae5099.jpeg",
+          "assets/frames/fae0ab1ff61a08716f28.jpeg",
+          "assets/frames/9454ed28148c9edf9545.jpeg"
+        ]
+      }
+    }
+  ],
+  "scope": {
+    "quality": "WBench Navigation158, seed 42.",
+    "efficiency": "381 frames, 832 × 464, one B200, FlashAttention 2; mean latency and peak GPU memory over two warmed runs.",
+    "bubble": "Outer bubble area is proportional to latency cubed."
+  }
+}

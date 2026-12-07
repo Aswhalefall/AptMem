@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="AptMem: adaptive exemplar and summary memory for interactive video world models."
+    />
+    <title>AptMem · What Memory Do World Models Need?</title>
+    <link rel="canonical" href="https://aswhalefall.github.io/AptMem/" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AptMem" />
+    <meta property="og:title" content="AptMem · What Memory Do World Models Need?" />
+    <meta property="og:description" content="Adaptive memory for long-horizon world generation. Explore results, visual comparisons and inference code." />
+    <meta property="og:url" content="https://aswhalefall.github.io/AptMem/" />
+    <meta property="og:image" content="https://aswhalefall.github.io/AptMem/assets/frames/5a7838b1bf7b1531a5d8.jpeg" />
+    <meta property="og:image:width" content="832" />
+    <meta property="og:image:height" content="464" />
+    <meta property="og:image:alt" content="AptMem returns to the bookstore, preserving the globe beside the aisle." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="evidence-data.js" defer></script>
+    <script src="main.js" defer></script>
+    <script src="showcase.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav">
+      <a class="wordmark" href="#"
+        >Apt<span>Mem</span
+        ><span class="brand-mark" aria-hidden="true">▦</span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="#comparisons">Revisits</a><a href="#results">Results</a
+        ><a href="https://github.com/Aswhalefall/AptMem">GitHub</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">MEMORY FOR INTERACTIVE WORLD MODELS</p>
+          <h1>What memory<br />do world models<br /><em>need?</em></h1>
+          <p class="intro">
+            Visual detail. Long-range context.<br />The right representation for
+            each attention head.
+          </p>
+          <p class="summary">
+            AptMem combines original visual exemplars and learned summaries to
+            preserve a world's appearance and layout when the camera returns.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#comparisons"
+              >Explore the revisits</a
+            ><a class="button secondary" href="#results">View paper results</a>
+          </div>
+          <p class="caption">
+            Frozen LingBot-World v2 · 14B · Inference-only code release
+          </p>
+        </div>
+        <div class="hero-scene">
+          <div class="scene-topline">
+            <span>LEAVE. TURN. REMEMBER.</span><span>Bookstore · seed 42</span>
+          </div>
+          <figure class="hero-main">
+            <img
+              src="assets/frames/5a7838b1bf7b1531a5d8.jpeg"
+              width="832"
+              height="464"
+              alt="AptMem returns to the bookstore: a globe beside the central aisle"
+              fetchpriority="high"
+            />
+            <figcaption>
+              <b>AptMem</b><span>Return · frame 333</span>
+            </figcaption>
+          </figure>
+          <div class="hero-pair">
+            <figure>
+              <img
+                src="assets/frames/86bbcf25d3cf5a33c3f9.jpeg"
+                width="832"
+                height="464"
+                alt="Initial bookstore view"
+              />
+              <figcaption>Initial view · frame 1</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="assets/frames/1632ca4d09f5645b11a6.jpeg"
+                width="832"
+                height="464"
+                alt="Full KV bookstore return at frame 333"
+              />
+              <figcaption>Full KV · same return frame</figcaption>
+            </figure>
+          </div>
+          <a class="scene-link" href="#comparisons"
+            >Inspect five scenes and eight methods</a
+          >
+        </div>
+      </section>
+      <section class="metrics-strip" aria-label="Paper highlights">
+        <div class="wrap metrics">
+          <div>
+            <strong>78.30</strong><span>WBench Overall</span
+            ><small>Full KV: 78.13</small>
+          </div>
+          <div>
+            <strong>24.76<span>%</span></strong
+            ><span>Retained KV / Full KV</span
+            ><small>27.34 vs 110.45 GiB</small>
+          </div>
+          <div>
+            <strong>149.48<span>s</span></strong
+            ><span>B200 generation latency</span
+            ><small>Full KV: 210.81 s</small>
+          </div>
+        </div>
+      </section>
+      <section id="comparisons" class="showcase section">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">THE WORLD SHOULD STILL BE THERE</p>
+            <h2>What comes back<br />when the camera does?</h2>
+            <p>
+              Inspect the same moments across methods. These complete frames
+              illustrate the paper’s appendix comparisons, with matched inputs,
+              camera commands and seed 42.
+            </p>
+          </div>
+          <noscript
+            ><p>
+              Enable JavaScript to compare frames and explore the charts. The
+              result table and highlighted revisit images remain available below
+              and above.
+            </p></noscript
+          >
+          <div
+            id="scene-tabs"
+            class="pill-tabs"
+            aria-label="Select a scene"
+          ></div>
+          <div class="gallery-heading">
+            <div>
+              <p id="scene-id" class="eyebrow"></p>
+              <h3 id="scene-headline"></h3>
+            </div>
+            <label class="select-wrap"
+              >Compare with
+              <select
+                id="baseline-select"
+                aria-label="Comparison method"
+              ></select
+            ></label>
+          </div>
+          <div class="compare-grid">
+            <figure>
+              <div class="image-label">
+                Initial view · Full KV <span>frame 1</span>
+              </div>
+              <button class="image-open" aria-label="Enlarge initial reference">
+                <img
+                  id="initial-frame"
+                  width="832"
+                  height="464"
+                  alt=""
+                  loading="lazy"
+                />
+              </button>
+            </figure>
+            <figure>
+              <div class="image-label">
+                <b id="baseline-name">Full KV</b
+                ><span class="current-frame"></span>
+              </div>
+              <button class="image-open" aria-label="Enlarge baseline frame">
+                <img
+                  id="baseline-frame"
+                  width="832"
+                  height="464"
+                  alt=""
+                  loading="lazy"
+                />
+              </button>
+            </figure>
+            <figure class="aptmem-frame">
+              <div class="image-label">
+                <b>AptMem</b><span class="current-frame"></span>
+              </div>
+              <button class="image-open" aria-label="Enlarge AptMem frame">
+                <img
+                  id="aptmem-frame"
+                  width="832"
+                  height="464"
+                  alt=""
+                  loading="lazy"
+                />
+              </button>
+            </figure>
+          </div>
+          <div class="timeline">
+            <span class="mini-label">MATCHED FRAME</span>
+            <div
+              id="frame-tabs"
+              class="frame-tabs"
+              aria-label="Select a frame"
+            ></div>
+            <span class="timeline-note"
+              >24 fps · complete frames · click to enlarge</span
+            >
+          </div>
+          <p id="scene-note" class="scene-note"></p>
+
+        </div>
+      </section>
+      <section id="results" class="results section">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">EVALUATION</p>
+            <h2>World consistency.<br />Less retained history.</h2>
+            <p>
+              Main results on WBench Navigation158, seed 42.
+              Higher scores are better.
+            </p>
+          </div>
+          <div class="frontier">
+            <div class="frontier-heading">
+              <div>
+                <p class="eyebrow">QUALITY × MEMORY × RUNTIME</p>
+                <h3>Find the trade-off.</h3>
+              </div>
+              <a href="data/evidence.json" download>Download chart data</a>
+            </div>
+            <div class="frontier-layout">
+              <div
+                class="chart-scroll"
+                tabindex="0"
+                aria-label="Quality and memory plot; scroll horizontally on narrow screens"
+              >
+                <svg
+                  id="efficiency-chart"
+                  viewBox="0 0 820 470"
+                  role="img"
+                  aria-labelledby="chart-title chart-description"
+                >
+                  <title id="chart-title">
+                    WBench quality versus peak GPU memory
+                  </title>
+                  <desc id="chart-description">
+                    Eight methods. Higher and farther left is better. Circle
+                    area is proportional to latency cubed, matching the paper
+                    figure. Use method buttons below for exact values.
+                  </desc>
+                </svg>
+              </div>
+              <aside id="method-inspector" aria-live="polite"></aside>
+            </div>
+            <div
+              id="chart-methods"
+              class="chart-methods"
+              aria-label="Inspect a method"
+            ></div>
+            <div class="chart-footnote">
+              <p>
+                Peak GPU memory on x; WBench Overall on y. Bubble area ∝ latency³.
+                Dashed line: Full KV.
+              </p>
+              <p>
+                Navigation158, seed 42. Efficiency: 381 frames at 832×464 on one
+                B200 with FlashAttention 2.
+              </p>
+            </div>
+          </div>
+          <div class="results-table-title">
+            <h3>All eight methods, all five dimensions.</h3>
+            <span>Navigation158 · seed 42</span>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <caption class="sr-only">
+                WBench Navigation158 scores reported in the manuscript
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Method</th>
+                  <th scope="col">Quality</th>
+                  <th scope="col">Setting</th>
+                  <th scope="col">Interaction</th>
+                  <th scope="col">Consistency</th>
+                  <th scope="col">Physical</th>
+                  <th scope="col">Overall</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Full-history KV</th>
+                  <td>80.81</td>
+                  <td>80.68</td>
+                  <td>81.83</td>
+                  <td>83.74</td>
+                  <td>63.62</td>
+                  <td>78.13</td>
+                </tr>
+                <tr>
+                  <th scope="row">FIFO</th>
+                  <td>79.96</td>
+                  <td>79.91</td>
+                  <td>73.00</td>
+                  <td>80.57</td>
+                  <td>54.96</td>
+                  <td>73.68</td>
+                </tr>
+                <tr>
+                  <th scope="row">Attention Sink</th>
+                  <td>80.59</td>
+                  <td>79.10</td>
+                  <td>80.11</td>
+                  <td>81.73</td>
+                  <td>60.58</td>
+                  <td>76.42</td>
+                </tr>
+                <tr>
+                  <th scope="row">Deep Sink</th>
+                  <td>81.04</td>
+                  <td>79.26</td>
+                  <td>81.14</td>
+                  <td>82.90</td>
+                  <td>62.07</td>
+                  <td>77.28</td>
+                </tr>
+                <tr>
+                  <th scope="row">Deep Forcing</th>
+                  <td>81.20</td>
+                  <td>79.43</td>
+                  <td>82.34</td>
+                  <td>82.86</td>
+                  <td>58.52</td>
+                  <td>76.87</td>
+                </tr>
+                <tr>
+                  <th scope="row">Relax Forcing</th>
+                  <td>81.49</td>
+                  <td>80.97</td>
+                  <td>82.25</td>
+                  <td>80.27</td>
+                  <td>61.09</td>
+                  <td>77.21</td>
+                </tr>
+                <tr>
+                  <th scope="row">WorldKV</th>
+                  <td>80.50</td>
+                  <td>78.73</td>
+                  <td>80.39</td>
+                  <td>82.22</td>
+                  <td>60.87</td>
+                  <td>76.54</td>
+                </tr>
+                <tr class="ours">
+                  <th scope="row">AptMem <span>Ours</span></th>
+                  <td>81.21</td>
+                  <td>81.90</td>
+                  <td>80.57</td>
+                  <td>84.10</td>
+                  <td>63.70</td>
+                  <td><strong>78.30</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="reproduce" class="wrap section reproduce">
+        <div>
+          <p class="eyebrow">REPRODUCE THE METHOD</p>
+          <h2>A small inference layer.<br />A familiar backbone.</h2>
+          <p>
+            Run AptMem and the baseline methods with the same LingBot-World v2
+            backbone.
+          </p>
+
+          <p class="release-note">
+            AptMem codec weights: download coming soon. For existing checkpoints,
+            see the
+            <a
+              href="https://github.com/Aswhalefall/AptMem/blob/main/docs/INFERENCE.md#codec-export"
+              >export instructions</a
+            >.
+          </p>
+        </div>
+        <div class="code-card">
+          <div class="code-header">
+            <span>INFERENCE ENTRY POINT</span
+            ><button id="copy-code" type="button">Copy</button>
+          </div>
+          <pre><code id="command">python -m aptmem.generate \
+  --method aptmem \
+  --checkpoint /path/to/14b-causal-fast \
+  --assets-dir /path/to/shared-assets \
+  --codecs /path/to/ngsafe_step900 \
+  --manifest cases.json \
+  --output outputs/aptmem</code></pre>
+          <p>
+            See the <a href="https://github.com/Aswhalefall/AptMem#inference">README</a>
+            for installation and single-/multi-GPU commands.
+          </p>
+          <div id="copy-status" class="sr-only" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="wordmark" href="#">Apt<span>Mem</span></a>
+      <p>
+        What Memory Do World Models Need?<br />Built on
+        <a href="https://github.com/robbyant/lingbot-world-v2"
+          >LingBot-World v2</a
+        >.
+      </p>
+      <span>Research code &amp; reproducibility</span>
+    </footer>
+    <dialog id="image-dialog">
+      <button id="close-image" aria-label="Close enlarged frame">Close</button
+      ><img id="enlarged-frame" alt="" />
+      <p id="enlarged-caption"></p>
+    </dialog>
+  </body>
+</html>

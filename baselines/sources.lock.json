@@ -1,0 +1,34 @@
+{
+  "WorldKV": {
+    "url": "https://github.com/cvlab-kaist/WorldKV",
+    "commit": "046f6d19890555fd4601e8888d7258bee12fad01",
+    "paper": "https://arxiv.org/html/2605.22718v1",
+    "files": {
+      "wan/modules/model_fast.py": "494a68b91acd12028ba88a2b4814ad4c5fc32d1bac6686071cd3cb02d564e280",
+      "wan/image2video_fast.py": "decb831ab8c3e46a202ec02d7ab59c2fa9a5603339e6a974524d16d2adc54091",
+      "run_retrieval_compress.sh": "5a7042c75d36a2be1084ff72ff20f84b33ca88bb6e4b526947585772d1e1a1f3",
+      "LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  },
+  "Relax-Forcing": {
+    "url": "https://github.com/zengqunzhao/Relax-Forcing",
+    "commit": "40e313390cb3da9dcd87303a010f215800ade876",
+    "paper": "https://arxiv.org/html/2603.21366v1",
+    "files": {
+      "wan/modules/causal_model.py": "e093b6572a82ecc8b456426e648c2cc1b60154f3d075b0bea8a1f52ae6b78abc",
+      "utils/history_selection.py": "0d38e26a24f412610795d2373989896df5730dc9ebc5b79d962716e2a674e687",
+      "configs/methods/relax_forcing.yaml": "0f23ab3daaab0383d651c23d5f860e749100b71ae6e8924a20fad7c9ab6160ec",
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  },
+  "DeepForcing": {
+    "url": "https://github.com/cvlab-kaist/DeepForcing",
+    "commit": "ea9961aa4bd5b554daeecdcf59e37c495fba9df6",
+    "paper": "https://arxiv.org/html/2512.05081v1",
+    "files": {
+      "wan/modules/causal_model.py": "3d5452e501445a8613c5af6f257581d080f13ccc5c66e5532393a6666be5c391",
+      "wan/modules/causal_model_DS.py": "61c3bc89d3d2ae345775f0588278b1167192dd5fcaa925c8aa8ca5253c5b100e",
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  }
+}
