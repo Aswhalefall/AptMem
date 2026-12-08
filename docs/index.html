@@ -382,12 +382,9 @@
           </p>
 
           <p class="release-note">
-            AptMem codec weights: download coming soon. For existing checkpoints,
-            see the
-            <a
-              href="https://github.com/Aswhalefall/AptMem/blob/main/docs/INFERENCE.md#codec-export"
-              >export instructions</a
-            >.
+            Download the <a href="https://huggingface.co/mxuang/AptMem">AptMem codec weights</a>
+            and follow the
+            <a href="https://github.com/Aswhalefall/AptMem#installation">setup instructions</a>.
           </p>
         </div>
         <div class="code-card">
@@ -399,7 +396,7 @@
   --method aptmem \
   --checkpoint /path/to/14b-causal-fast \
   --assets-dir /path/to/shared-assets \
-  --codecs /path/to/ngsafe_step900 \
+  --codecs weights/aptmem \
   --manifest cases.json \
   --output outputs/aptmem</code></pre>
           <p>

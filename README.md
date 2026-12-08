@@ -44,7 +44,11 @@ pip install -e . --no-deps
 
 Download the [LingBot-World v2 14B causal-fast weights](https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-fast), including T5, VAE and tokenizer assets. Set `--checkpoint` and `--assets-dir` to that directory.
 
-**AptMem codec weights: download coming soon.** Existing checkpoint users can follow the [export command](docs/INFERENCE.md#codec-export).
+Download the [AptMem codec weights](https://huggingface.co/mxuang/AptMem):
+
+```bash
+hf download mxuang/AptMem --local-dir weights/aptmem
+```
 
 ## Inference
 
@@ -53,7 +57,7 @@ Download the [LingBot-World v2 14B causal-fast weights](https://huggingface.co/r
 ```bash
 python -m aptmem.generate --method aptmem \
   --checkpoint /path/to/14b-causal-fast --assets-dir /path/to/14b-causal-fast \
-  --codecs /path/to/ngsafe_step900 \
+  --codecs weights/aptmem \
   --image examples/00/image.jpg --prompt-file examples/00/prompt.txt \
   --action-path examples/00 --frames 317 --seed 42 \
   --output outputs/aptmem
@@ -67,7 +71,7 @@ For single-gpu acceleration like B200, add `--runtime accelerated --rope fused_f
 torchrun --rdzv_backend=c10d --rdzv_endpoint=127.0.0.1:0 --nproc_per_node=4 \
   -m aptmem.generate --method aptmem --fsdp \
   --checkpoint /path/to/14b-causal-fast --assets-dir /path/to/14b-causal-fast \
-  --codecs /path/to/ngsafe_step900 \
+  --codecs weights/aptmem \
   --image examples/00/image.jpg --prompt-file examples/00/prompt.txt \
   --action-path examples/00 --frames 317 --seed 42 \
   --output outputs/aptmem_sp4
