@@ -59,7 +59,7 @@ python -m aptmem.generate --method aptmem \
   --output outputs/aptmem
 ```
 
-For B200 acceleration, add `--runtime accelerated --rope fused_fp64 --cache-camera`. See [setup](docs/INFERENCE.md#acceleration).
+For single-gpu acceleration like B200, add `--runtime accelerated --rope fused_fp64 --cache-camera`. See [setup](docs/INFERENCE.md#acceleration).
 
 ### Four GPUs
 
