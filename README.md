@@ -1,11 +1,15 @@
 <h1 align="center">AptMem</h1>
 <h3 align="center">What Memory Do World Models Need?</h3>
 <p align="center">
-  <a href="#results">Results</a> ·
-  <a href="#installation">Installation</a> ·
-  <a href="#inference">Inference</a> ·
-  <a href="docs/INFERENCE.md">Usage</a> ·
-  <a href="https://aswhalefall.github.io/AptMem/">Project page</a>
+  <a href="https://aswhalefall.github.io/AptMem/">
+    <img src="https://img.shields.io/badge/Project_Page-087E86?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Project Page" height="28">
+  </a>
+  <a href="https://huggingface.co/mxuang/AptMem">
+    <img src="https://img.shields.io/badge/Model_Weights-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="Model Weights" height="28">
+  </a>
+  <a href="#installation">
+    <img src="https://img.shields.io/badge/Quick_Start-3955A3?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Quick Start" height="28">
+  </a>
 </p>
 
 Inference code for **AptMem**, adaptive memory for long-horizon world generation with LingBot-World v2.
