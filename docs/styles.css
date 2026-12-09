@@ -547,7 +547,6 @@ thead th,
 }
 .hero-scene {
   min-width: 0;
-  transform: rotate(-1deg);
   padding: 18px;
   background: var(--night);
   border-radius: 12px;
@@ -1027,7 +1026,6 @@ dialog p {
     grid-template-columns: 1fr;
   }
   .hero-scene {
-    transform: none;
     padding: 14px;
   }
   .hero h1 {
