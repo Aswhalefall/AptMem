@@ -138,14 +138,15 @@ h1 em {
   font-size: 14px;
   font-weight: 650;
 }
-.paper-pending {
+.paper-link {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: var(--muted);
-  background: #f4f6f8;
-  border-color: var(--line);
-  cursor: default;
+  color: #b31b1b;
+  border-color: #b31b1b;
+}
+.paper-link:hover {
+  background: #fff1f2;
 }
 .primary {
   background: var(--teal);

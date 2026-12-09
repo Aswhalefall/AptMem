@@ -1,7 +1,9 @@
 <h1 align="center">AptMem</h1>
 <h3 align="center">What Memory Do World Models Need?</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-Coming_Soon-8B949E?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white&amp;labelColor=6E7681" alt="arXiv — Coming soon" title="arXiv link coming soon" height="28">
+  <a href="https://arxiv.org/abs/2612.13504">
+    <img src="https://img.shields.io/badge/arXiv-2612.13504-B31B1B?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="arXiv: 2612.13504" height="28">
+  </a>
   <a href="https://aswhalefall.github.io/AptMem/">
     <img src="https://img.shields.io/badge/Project_Page-087E86?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Project Page" height="28">
   </a>
